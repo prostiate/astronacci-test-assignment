@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cabin backdrop: a soft radial "sky" gradient behind the boarding pass. */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 600px at 50% -10%, #cfe0ec 0%, #e9eef2 45%, #dbe3ea 100%);
+  background-attachment: fixed;
+}
+
+/* Perforated ticket edge used between the boarding-pass sections. */
+.ticket-perforation {
+  background-image: radial-gradient(circle, transparent 0 5px, currentColor 5px 6px);
+  background-size: 16px 16px;
+  background-repeat: repeat-x;
+  background-position: center;
+}

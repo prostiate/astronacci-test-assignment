@@ -1,0 +1,35 @@
+# Keep the build context small. Only files needed by `pnpm build` are copied
+# (src, index.html, config files, package.json, pnpm-lock.yaml, nginx/).
+
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+.vite
+*.tsbuildinfo
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Version control & docs
+.git
+.gitignore
+*.md
+
+# Tests (not needed to build the production bundle)
+e2e
+playwright.config.ts
+test-results
+playwright-report
+blob-report
+playwright/.cache
+
+# Local env & SQLite files
+*.local
+.env
+*.db
+
+# OS cruft
+.DS_Store
+Thumbs.db

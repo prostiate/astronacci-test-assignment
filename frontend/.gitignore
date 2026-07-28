@@ -1,0 +1,32 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Local env & caches (keep .env.example tracked)
+*.local
+.env
+.vite
+
+# TypeScript / Vite
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# SQLite files created by local E2E runs
+*.db
+*.db-shm
+*.db-wal
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# OS cruft
+.DS_Store
+Thumbs.db

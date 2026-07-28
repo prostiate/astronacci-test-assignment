@@ -1,0 +1,3 @@
+# Comment everything in docs
+docs/*
+!docs/.gitkeep

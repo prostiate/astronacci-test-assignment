@@ -1,0 +1,27 @@
+# Keep the build context small and reproducible. Do NOT ignore Go sources,
+# go.mod/go.sum, or internal/database/migrations (embedded at build time).
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Version control & docs
+.git
+.gitignore
+*.md
+
+# Build output
+bin/
+
+# Local env (container config comes from compose)
+.env
+
+# SQLite database files (created at runtime)
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# OS cruft
+.DS_Store
+Thumbs.db

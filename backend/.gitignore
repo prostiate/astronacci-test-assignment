@@ -1,0 +1,15 @@
+# Compiled binary
+/bin/
+server
+
+# SQLite database files (vouchers.db and its WAL/SHM sidecars)
+*.db
+*.db-shm
+*.db-wal
+
+# Local env (keep .env.example tracked)
+.env
+
+# OS cruft
+.DS_Store
+Thumbs.db
